@@ -2,7 +2,7 @@ The conference calendar's format is an extended Markdown subset.
 
 Conference information is at the top of each file, and talks are below the conference detail. 
 
-A title for the conference starts with "#" and titles for talks start with "##". Metadata for each are a level deeper ("##" for conference data and "###" for talk data) and have a keyword and colon afterward ("## Location:" for example). Additional text-based data for each is free-form and can be either plain text or may have [Markdown](http://daringfireball.net/projects/markdown/basics)-formatted text.
+A title for the conference starts with `#` and titles for talks start with `##`. Metadata for each are a level deeper (`##` for conference data and `###` for talk data) and have a keyword and colon afterward (`## Location:` for example). Additional text-based data for each is free-form and can be either plain text or may have [Markdown](http://daringfireball.net/projects/markdown/basics)-formatted text.
 
 ## Conferences
 
