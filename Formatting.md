@@ -1,5 +1,11 @@
 The conference calendar's format is an extended Markdown subset.
 
+Conference information is at the top of each file, and talks are below the conference detail. 
+
+A title for the conference starts with "#" and titles for talks start with "##". Metadata for each are a level deeper ("##" for conference data and "###" for talk data) and have a keyword and colon afterward ("## Location:" for example). Additional text-based data for each is free-form and can be either plain text or may have [Markdown](http://daringfireball.net/projects/markdown/basics)-formatted text.
+
+## Conferences
+
 Each conference is in its own file and the file is contained in a year directory.
 
 Filenames should represent the conference name, as it makes it more obvious when editing and the filenames are seen when .ics (calendar) files are produced. However, the actual conference name is parsed from the contents of the file, so the filename doesn't have to have a 1:1 mapping to the conference title.
@@ -8,11 +14,15 @@ When possible, omit the year from the conference's title. (The year directory ta
 
 The conference date is optional, but recommended. (If omitted, then it will be assumed that the first and last talks are the starting and stopping dates of the conference... but it's better to be explicit.)
 
+## Talks
+
 Talks are optional, as we may just have a presence at a conference (such as sponsoring it) and not have anyone speaking. However, if there are talks, please include all the relevant information. All of the details are optional, except for the title.
 
 If dates and times are left out, then the conference and/or talk will not show up in the calendar output, so make sure to try to have a date and time.
 
 To emphasize talk times, we use `### Time:` for talks and `## Date:` for the conference. However, dates without times (for those with unknown times) are supported for talks.
+
+## Examples
 
 ```markdown
 # Generic Linux Conference
