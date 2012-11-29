@@ -1,5 +1,3 @@
-## Adding or modifying conference data
-
 The standard, easiest way to add new conferences or update conference data is to [https://github.com/OSAS/rh-events/issues/new](file a new issue) in [https://github.com/OSAS/rh-events/issues](the issue tracker). Please try to use [wiki/Formatting](proper formatting), if possible.
 
 You may also contact anyone with access to the repository directly (via email, for example). Although, we do prefer that you [wiki/Formatting](use the proper formatting) and file an issue.
