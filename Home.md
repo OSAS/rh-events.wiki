@@ -1,1 +1,1 @@
-Welcome to the rh-events wiki!
+You probably really want to check out our [Formatting](Formatting) document.
