@@ -4,6 +4,8 @@ Conference information is at the top of each file, and talks are below the confe
 
 A title for the conference starts with `#` and titles for talks start with `##`. Metadata for each are a level deeper (`##` for conference data and `###` for talk data) and have a keyword and colon afterward (`## Location:` for example). Additional text-based data for each is free-form and can be either plain text or may have [Markdown](http://daringfireball.net/projects/markdown/basics)-formatted text.
 
+We use two empty lines to give a bit of breathing room between blocks of data (such as talks). Although it's not necessary for the parser, the extra space makes it easier for people reading the Markdown source files, so please respect others when formatting and add in a bit of extra space. _Thanks!_
+
 ## Conferences
 
 Each conference is in its own file and the file is contained in a year directory.
