@@ -1,4 +1,4 @@
-# Generic Linux Kernel Conference
+# Sample conference & talks
 ## Location: Boston, MA
 ## Date: October 13
 
