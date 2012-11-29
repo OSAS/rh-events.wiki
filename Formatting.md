@@ -22,6 +22,8 @@ Talks are optional, as we may just have a presence at a conference (such as spon
 
 If dates and times are left out, then the conference and/or talk will not show up in the calendar output, so make sure to try to have a date and time.
 
+Please specify the timezone when adding times. Full times are listed on the website, but having timezones specified can help calendars do the conversion magic needed to display correct times.
+
 To emphasize talk times, we use `### Time:` for talks and `## Date:` for the conference. However, dates without times (for those with unknown times) are supported for talks.
 
 ## Examples
@@ -39,7 +41,7 @@ For more information, check out the website at http://this.is.just.an.example.co
 
 ## FOSS is for YOU!
 ### Name: Sally Smith
-### Time: April 13, 2013 14:30
+### Time: April 13, 2013 14:30 PDT
 
 You can put a lot of text in here. It can be
 hard wrapped or just flow off the edge.
