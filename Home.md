@@ -1,1 +1,1 @@
-You probably really want to check out our [Formatting](Formatting) document.
+You probably really want to check out our [Formatting](wiki/Formatting) document.
