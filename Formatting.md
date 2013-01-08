@@ -59,7 +59,7 @@ And here's another paragraph, with a link http://exmaple.com/
 
 ## Another talk
 ### Name: Joe Bob Joebob
-### Time: November 29, 2013
+### Time: November 29, 2013 13:00 CEST
 
 This is a test
 
