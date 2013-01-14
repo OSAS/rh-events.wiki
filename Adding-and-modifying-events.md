@@ -1,6 +1,9 @@
 ## The easy, recommended way
 The standard, easiest way to add new conferences or update conference data is to [file a new issue](https://github.com/OSAS/rh-events/issues/new) in [the issue tracker](https://github.com/OSAS/rh-events/issues). Please try to use [proper formatting](Formatting), if possible.
 
+## Other easy ways
+It is possible to edit files in-place on github - this will create a fork and pull request automatically. To do this navigate to the file directly in the web interface, and click "Edit" when you are viewing the page sources.
+
 You may also contact anyone with access to the repository directly (via email, for example).
 
 ## Advanced editing (for those familiar with git and github)
