@@ -11,8 +11,8 @@ The basics:
   [Markdown](http://daringfireball.net/projects/markdown/basics)
   text.
 * When writing URLs in Markdown for descriptions, be sure to either
-  specify them in the Markdown style with [title] immediately followed
-  by (http://so-on.and/so-forth/) or by enclosing a URL in < and >
+  specify them in the Markdown style with `[title here](http://so-on.and/so-forth/)` 
+  or by enclosing a URL in `<` and `>`
 
 We use two empty lines to give a bit of breathing room between big
 blocks of data (such as talks). Although it's not necessary, the extra
@@ -28,11 +28,11 @@ directory.
 In other words, the directory structure looks something like this:
 
 ```
-  2013:
+  2013/
     Akademy.yml           LatinoWare.yml               PHPColumbus911.yml
     AllThingsOpen.yml     LibrePlanet.yml              POSSCON.yml
 
-  2014:
+  2014/
     Devconfcz.yml  FOSDEM.yml  LibreGraphicsMeeting.yml  LinuxConfAU.yml
 ```
 
