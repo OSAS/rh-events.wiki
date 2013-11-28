@@ -1,1 +1,1 @@
-You probably really want to check out our [Formatting](wiki/Formatting) document or [How to add or modify events](wiki/Adding-and-modifying-events).
+You probably really want to check out our [Formatting](wiki/Formatting) document or [How to add or modify events](wiki/Adding-and-modifying-events).

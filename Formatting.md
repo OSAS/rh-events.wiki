@@ -1,74 +1,249 @@
-The conference calendar's format is an extended Markdown subset.
+The basics:
 
-Conference information is at the top of each file, and talks are below the conference detail. 
+* Each conference event is a YAML file.
+* Conference YAML files are grouped by each year into directories.
+* General conference information is at the top of each file, and (optional)
+  talks are below the conference information.
+* Descriptions for both the conference and for each talk are blocks of
+  basic
+  [github-flavored](//help.github.com/articles/github-flavored-markdown)
+  [Markdown](http://daringfireball.net/projects/markdown/basics)
+  text.
+* When writing URLs in Markdown for descriptions, be sure to either
+  specify them in the Markdown style with [title] immediately followed
+  by (http://so-on.and/so-forth/) or by enclosing a URL in < and >
 
-A title for the conference starts with `#` and titles for talks start with `##`. Metadata for each are a level deeper (`##` for conference data and `###` for talk data) and have a keyword and colon afterward (`## Location:` for example). Additional text-based data for each is free-form and can be either plain text or may have [Markdown](http://daringfireball.net/projects/markdown/basics)-formatted text.
+We use two empty lines to give a bit of breathing room between big
+blocks of data (such as talks). Although it's not necessary, the extra
+space makes it easier for people reading the files, so please respect
+others when formatting and add in a bit of extra space. _Thanks!_
 
-We use two empty lines to give a bit of breathing room between blocks of data (such as talks). Although it's not necessary for the parser, the extra space makes it easier for people reading the Markdown source files, so please respect others when formatting and add in a bit of extra space. _Thanks!_
 
 ## Conferences
 
-Each conference is in its own file and the file is contained in a year directory.
+Each conference is in its own file and the file is contained in a year
+directory.
 
-Filenames should represent the conference name, as it makes it more obvious when editing and the filenames are seen when .ics (calendar) files are produced. However, the actual conference name is parsed from the contents of the file, so the filename doesn't have to have a 1:1 mapping to the conference title.
+### Titles
 
-When possible, omit the year from the conference's title. (The year directory takes care of making this obvious, and the end result will be seen on the page.)
+Filenames should represent the conference name, to make it more obvious
+for people editing files. The actual name is part of the data in the
+file, however.
 
-The conference date is optional, but recommended. (If omitted, then it will be assumed that the first and last talks are the starting and stopping dates of the conference... but it's better to be explicit.)
+A conference name should not include a year in either the filename or
+the title.
+
+### Dates
+
+The conference date is optional, but recommended. (If omitted, then it
+will be assumed that the first and last talks are the starting and
+stopping dates of the conference... but it's better to be explicit.)
+
+It is possible to specify only a `start` but no end. If this occurs,
+then it is assumed that it is a one day event.
+
+### Special conferences
+
+#### Series
+
+A "series" helps group different talks together, regardless of location
+(virtual or real-world).
+
+For example, you may have several on-line talks that are taking place
+in a video chat or in IRC. Or there may be actual in-person talks that
+are part of a traveling roadshow.
+
+You can enable this special type by adding `type: series` to the
+conference information.
+
+A series will show up differently in calendars, as it will skip the main
+grouping and only show the individual events. This also happens for the
+website, as both the calendar widget "current" upcoming events will
+treat series talks at a top-level, similar to conferences.
+
 
 ## Talks
 
-Talks are optional, as we may just have a presence at a conference (such as sponsoring it) and not have anyone speaking. However, if there are talks, please include all the relevant information. All of the details are optional, except for the title.
+Talks are optional.
 
-If dates and times are left out, then the conference and/or talk will not show up in the calendar output, so make sure to try to have a date and time.
+We may just have a presence at a conference (such as sponsoring it) and
+not have anyone speaking. Or, perhaps, there isn't enough information
+yet to list talks.
 
-Please specify the timezone when adding times. Full times are listed on the website, but having timezones specified can help calendars do the conversion magic needed to display correct times.
+However, if there are talks, please include all the relevant
+information.
 
-To emphasize talk times, we use `### Time:` for talks and `## Date:` for the conference. However, dates without times (for those with unknown times) are supported for talks.
+All of the details are optional, except for the title. (This means that
+a talk that is intended to happen and there aren't many details, you can
+fill in what you know and add more later.)
+
+## Dates, times, & zones
+
+While dates and times are optional for both conferences and talks, it's
+important to include them when you can. (As mentioned above: the
+conference start and end times will be guessed by talk times, if there
+are talks on the start and end days, both with times.)
+
+Please note, however: If dates and times are left out, then the
+conference and/or talk will not show up in the calendar — both the
+website's widget as well as the .ics file people subscribe to in their
+calendering software — so make sure to try to have a date and time.
+
+You *must* use a timezone abbreviation (such as EST, EDT, CET, CEST,
+GMT, UTC, etc.) on all date, times that contain times. Full times
+are listed on the website, but having timezones specified can help
+calendars do the conversion magic needed to display correct local time
+for everyone.
+
+# Timezone overrides
+
+Timezones can _also_ be specified as a separate field in both
+conferences and talks. If this optional `timezone` field is included,
+then it will override whatever timezone abbreviation is included in
+a timestring. This helps to eliminate any ambiguous timezones. Please
+note that the software already prioritizes US timezones and tries hard
+to figure out what IST means (Irish or India) based on a conference or
+talk location, so you probably can ignore the `timezone` field and
+things should "just work".
+
+If you must use an override, the string you use _must_ be one of those
+specified by [the Ruby timezone mapping](https://github.com/rails/rails/blob/master/activesupport/lib/active_support/values/time_zone.rb#L35)
+
 
 ## Examples
 
-```markdown
-# Generic Linux Conference
-## Location: Boston, MA
-## Date: October 13 2013
+These examples are based on actual events in the past. However, some of
+the information has been truncated for brevity.
 
-Here's an optional paragraph or two about the conference. We can do free-form stuff here.
-You don't need to have any detailed information about a conference, by-the-way.
+### Conference-only
 
-For more information, check out the website at http://this.is.just.an.example.com/someconference/
+This is a very short blurb about a conference.
+
+This is enough information when any of the following is true:
+
+1. There will be Red Hat representation (or this is a Red Hat sponsored
+   event), but there are no Red Hat employees giving talks.
+2. No talk information is known at the time.
+
+If there are talks which _will_ be given at the conference, but no time
+is known, please add the talk and omit the time. (Later, when the
+conference schedule is made available, please re-edit the conference
+data and add the time.)
+
+```yaml
+name: FOSDEM
+location: Brussels, Belgium
+start: 2014-02-01
+end: 2014-02-02
+description: |
+  The Free and Open source Software Developers’ European Meeting (FOSDEM)
+  is a two-day event organized by volunteers to promote the widespread use
+  of Free and Open Source software. For more information on FOSDEM, visit
+  the web site at <http://fosdem.org/2014/>
+```
+
+### Conference and talks
+
+I've omitted the start and end times of the conference information. As
+the talks that are included below range from the days of 2013-02-02 to
+2013-02-03, it will automatically figure out the conference dates from
+those.
+
+If the talks were all in 2013-02-02 and the conferece was longer in
+either direction, then the assumption won't work. In that case, you
+would have to provide the precise start and end times for the
+conference.
+
+```yaml
+name: FOSDEM
+location: Brussels, Belgium
+description: |
+  The Free and Open source Software Developers’ European Meeting (FOSDEM)
+  is a two-day event organized by volunteers to promote the widespread use
+  of Free and Open Source software. For more information on FOSDEM, [visit
+  the conference website](http://fosdem.org/).
+
+talks:
+
+- title: QEMU USB status report 2012
+  speaker: Hans de Goede
+  start: 2013-02-02 11:00 CET
+  end: 2013-02-02 11:30 CET
+  description: |
+    This talk gives an overview on the state of the QEMU USB subsystem. What
+    happened last year? What are the plans for the future? Where do we stand
+    in terms of USB 3.0 support?
+
+- title: Using Personas to Target Users
+  speaker: Dave Neary
+  start: 2013-02-02 12:15 CET
+  end: 2013-02-02 12:40 CET
+  description: |
+    Personas were made famous by Alan Moore in "The Inmates are Running the
+    Asylum", a seminal book on user interface design for computer
+    programmers. They have been used for decades in the marketing industry
+    to help target specific market segments with ads and products. Personas
+    help you frame feature discussions while developing your software, guide
+    your communication and conference strategy, and ultimately help you to
+    have a more popular, better project.
+
+    This presentation will cover the basics of:
+
+    * What is a persona?
+    * How do I come up with one (or several) for my project?
+    * What can I do with them?
+
+- title: The Keeper of Secrets
+  speaker: Leslie Hawthorn
+  start: 2013-02-03 17:00 CET
+  end: 2013-02-03 17:50 CET
+  description: |
+    Whilst the mantra of free and open source software communities focus on
+    transparency and collaboration, community leaders will often find that
+    the most significant conversations are those they have 1/1 and "behind
+    closed doors." As a community leader, one is called upon to be both
+    trusted confidant and change agent, and being effective in both roles
+    simultaneously can be a quite difficult -- and deeply humorous -- dance.
+    Join Leslie Hawthorn as she explores the nuances of public and private
+    discourse in FOSS projects, using real world examples from her
+    experience interacting with more than 200 communities over the past six
+    years.
+```
+
+### Series
+
+A "series" helps group different talks together, regardless of location
+(virtual or real-world). Please see above for more information.
 
 
-## FOSS is for YOU!
-### Name: Sally Smith
-### Time: April 13, 2013 14:30 PDT
+```yaml
+name: OpenStack Hands-On Labs
+type: series
+description: |
+  Bring your laptops and Join us as Dan Radez, from Red Hat shows us how
+  to install and configure OpenStack. This presentation includes a demo of
+  RDO and the opportunity for our meetup participants to install OpenStack
+  on their laptops.
 
-You can put a lot of text in here. It can be
-hard wrapped or just flow off the edge.
+talks:
 
-It's basically Markdown so you can do anything
-Markdown supports, like lists:
+- title: OpenStack Philly Lab
+  speaker: Dan Radez
+  location: Philadelphia, PA
+  timezone: Eastern Time (US & Canada)
+  start: 2013-11-19 18:00 EST
+  end: 2013-11-19 20:00 EST
+  description: |
+    OpenStack Philly Meetup. More details at
+    <http://www.meetup.com/Philly-OpenStack-Meetup-Group/events/144907072/>
 
-1. Foo
- * Bar
- * baz
-2. Fiz
-
-And here's another paragraph, with a link http://exmaple.com/
-
-
-## Another talk
-### Name: Joe Bob Joebob
-### Time: November 29, 2013 13:00 CEST
-
-This is a test
-
-
-## Learning about YAET: "Yet Another Example Talk"
-### Names: George Jetson & Fred Flintstone
-### Time: December 14, 2013 4:50 GMT+3
-
-This is just another talk example.
-
-Here are more Things–And–Stuff™.
+- title: OpenStack Connecticut Lab
+  speaker: Dan Radez
+  location: Rocky Hill, CT
+  timezone: Eastern Time (US & Canada)
+  start: 2013-11-20 18:00 EST
+  end: 2013-11-20 20:00 EST
+  description: |
+    OpenStack Connecticut Meetup. More details at
+    <http://www.meetup.com/Openstack-Connecticut/events/143713952/>
 ```
