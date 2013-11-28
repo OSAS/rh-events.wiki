@@ -1,6 +1,7 @@
 The basics:
 
-* Each conference event is a YAML file.
+* Each conference event is a [YAML](https://en.wikipedia.org/wiki/YAML)
+  file.
 * Conference YAML files are grouped by each year into directories.
 * General conference information is at the top of each file, and (optional)
   talks are below the conference information.
@@ -24,14 +25,49 @@ others when formatting and add in a bit of extra space. _Thanks!_
 Each conference is in its own file and the file is contained in a year
 directory.
 
+In other words, the directory structure looks something like this:
+
+```
+  2013:
+    Akademy.yml           LatinoWare.yml               PHPColumbus911.yml
+    AllThingsOpen.yml     LibrePlanet.yml              POSSCON.yml
+
+  2014:
+    Devconfcz.yml  FOSDEM.yml  LibreGraphicsMeeting.yml  LinuxConfAU.yml
+```
+
+Inside of each file, you'll find the conference data in YAML, which
+looks like:
+
+```yaml
+name: Libre Graphics Meeting
+location: Leipzig, Germany
+start: 2014-04-02
+end: 2014-04-05
+description: |
+  Libre Graphics Meeting is the annual conference and workshop for users
+  and makers of free software creative applications. The event is open to
+  anyone with an interest in open source graphics, design, and creative
+  culture. Software developers and artists alike are invited to attend,
+  and will be welcome to submit topics for presentations, hands-on
+  workshops, and birds-of-a-feather sessions.
+
+  More information is available at
+  <http://libregraphicsmeeting.org/>
+```
+
 ### Titles
 
 Filenames should represent the conference name, to make it more obvious
-for people editing files. The actual name is part of the data in the
+for people editing files. The actual `name:` is part of the data in the
 file, however.
 
-A conference name should not include a year in either the filename or
-the title.
+If you need to use punctuation or other special characters, please wrap
+the name in quotes (either " or '). Otherwise, you're free to just type
+normal alphanumeric characters (in UTF-8) after the `name:` field.
+
+Note: A conference name should not include years in either the filename
+or the title.
 
 ### Dates
 
@@ -41,6 +77,38 @@ stopping dates of the conference... but it's better to be explicit.)
 
 It is possible to specify only a `start` but no end. If this occurs,
 then it is assumed that it is a one day event.
+
+Dates are formatted with a four-digit year, a month, and a day, with
+hyphens in between each number. Example: `2013-01-23`.
+
+This format is friendly for humans and computers alike and is completely
+unambiguous, unlike the month/day/year and day/month/year formats.
+
+Conferences do not have support for time, only date.
+
+### Description
+
+Descriptions are formatted in Markdown, which is like plain text with
+a few special features (like bullet and link support, for exmaple).
+
+A description can be a single line, like so:
+
+```yaml
+description: This is a simple description.
+```
+
+...or it may be a block, which may contain multiple lines:
+
+```yaml
+description: |
+  This is a longer description.
+
+  See how there's a pipe symbol above? That "|" character says "there's
+  more to this comment than just one line". Also, note how the line
+  wraps around with 2 spaces at the beginning for indentation?
+
+  Note: You can have the line extend off the side and not hard-wrap... The formatting is not too picky.
+```
 
 ### Special conferences
 
@@ -65,6 +133,28 @@ treat series talks at a top-level, similar to conferences.
 ## Talks
 
 Talks are optional.
+
+For a conference to support talks, it _must_ have a `talks:` field with
+a list of talks below.
+
+Each talk starts with a `-` mark.
+
+```yaml
+- title: Your talk title here
+  speaker: Tux the Penguin
+  start: 2013-11-19 18:00 PDT
+  end: 2013-11-19 20:00 PDT
+  description: |
+    This is a description, written in Markdown.
+
+    * Bullet point
+
+    1. Number bullets
+    2. Another numbered bullet
+
+    Check out the [Red Hat Communty](http://community.redhat.com/)
+    website!
+```
 
 We may just have a presence at a conference (such as sponsoring it) and
 not have anyone speaking. Or, perhaps, there isn't enough information
@@ -94,6 +184,10 @@ GMT, UTC, etc.) on all date, times that contain times. Full times
 are listed on the website, but having timezones specified can help
 calendars do the conversion magic needed to display correct local time
 for everyone.
+
+Don't worry too much about daylight savings time. You _should_ try to
+use the correct one — but if you don't, the system will correct it for
+you based on the date.
 
 # Timezone overrides
 
