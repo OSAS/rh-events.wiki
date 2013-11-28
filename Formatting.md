@@ -179,6 +179,10 @@ conference and/or talk will not show up in the calendar — both the
 website's widget as well as the .ics file people subscribe to in their
 calendering software — so make sure to try to have a date and time.
 
+Times can be either 12 or 24 hour format. 24 hour format is preferred,
+as that's much of what the world outside the USA uses. However,
+the system is able to parse 12 hour times with am/pm designation.
+
 You *must* use a timezone abbreviation (such as EST, EDT, CET, CEST,
 GMT, UTC, etc.) on all date, times that contain times. Full times
 are listed on the website, but having timezones specified can help
