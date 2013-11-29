@@ -17,10 +17,10 @@ personal "fork".
 Please try to use [proper formatting](Formatting). (But don't worry if
 it's not 100% correct — if there are errors, we'll fix them.)
 
-### Temlpate
+### Quick copy-and-paste-and-edit template
 
 In case you're creating a new event and want to use a quick 
-copy-and-paste-and-tweak template, you can start with this:
+copy-and-paste-and-edit template, you can start with this:
 
 ```yaml
 name: CONFERENCE NAME HERE
