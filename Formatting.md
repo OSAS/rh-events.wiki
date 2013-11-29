@@ -183,11 +183,12 @@ Times can be either 12 or 24 hour format. 24 hour format is preferred,
 as that's much of what the world outside the USA uses. However,
 the system is able to parse 12 hour times with am/pm designation.
 
-You *must* use a timezone abbreviation (such as EST, EDT, CET, CEST,
-GMT, UTC, etc.) on all date, times that contain times. Full times
-are listed on the website, but having timezones specified can help
-calendars do the conversion magic needed to display correct local time
-for everyone.
+You *must* use 
+[a timezone abbreviation](https://en.wikipedia.org/wiki/List_of_time_zone_abbreviations) 
+(such as EST, EDT, CET, CEST, GMT, UTC, etc.) on all date + times. 
+Full times are listed on the community website, but having timezones 
+specified can help calendars do the conversion magic needed to 
+display correct local time for everyone.
 
 Don't worry too much about daylight savings time. You _should_ try to
 use the correct one — but if you don't, the system will correct it for
