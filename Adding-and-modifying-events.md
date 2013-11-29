@@ -11,8 +11,8 @@ If you don't have commit access, it will fork the repo where you can
 edit the file in your own copy. After saving the file, [send a pull
 request](https://help.github.com/articles/creating-a-pull-request) 
 ([detailed info](https://help.github.com/articles/using-pull-requests)). 
-(There's a button to do this at the top of the page of your own
-personal "fork".)
+There's a button to do this at the top of the page of your own
+personal "fork".
 
 Please try to use [proper formatting](Formatting). (But don't worry if
 it's not 100% correct — if there are errors, we'll fix them.)
