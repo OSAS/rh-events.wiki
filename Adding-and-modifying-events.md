@@ -25,6 +25,8 @@ copy-and-paste-and-tweak template, you can start with this:
 ```yaml
 name: CONFERENCE NAME HERE
 location: SOMEPLACE, COUNTRY
+start: 2013-01-01
+end: 2013-01-01
 description: |
   This is a Markdown block of text with conference info.
 
@@ -46,8 +48,8 @@ talks:
 
 - title: SECOND TALK
   speaker: SOMEBODY ELSE
-  start: 2013-02-02 12:00 PDT
-  end: 2013-02-02 12:30 PDT
+  start: 2013-01-01 12:00 PDT
+  end: 2013-01-01 12:30 PDT
   description: |
     EDIT and ADD your own description here, using Markdown.
 ```
