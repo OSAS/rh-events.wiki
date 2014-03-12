@@ -63,6 +63,14 @@ Text should _not_ be in uppercase, unless needed. Text is
 only uppercase in the examples to make the it stand out a bit
 more.
 
+Try to keep the conference names short. Do not put the year in
+the conference name. Years are specified by folder and dates.
+
+If you have related talks grouped in a series instead of a
+conference, please
+[format your events as a series](Formatting#wiki-series)
+([example of a series](Formatting#wiki-series-1)).
+
 For additional formatting information, including how to format
 series and other information, please 
 [read the formatting document](Formatting).
