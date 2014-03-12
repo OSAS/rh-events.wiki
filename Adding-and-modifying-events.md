@@ -9,6 +9,7 @@ If there's no file for your conference yet, you can
 Please reference another file, 
 look at [the simple example below](#wiki-quick-copy-and-paste-and-edit-template),
 or consult the [extensive documentation on formatting](Formatting). 
+
 The filename should be formatted like thus: `FooConference Bar.yml` (spaces and dashes are allowed, StudlyCaps are encouraged, but underscores are somewhat frowned upon).
 
 If you don't have commit access, GitHub will fork the repo where you can
