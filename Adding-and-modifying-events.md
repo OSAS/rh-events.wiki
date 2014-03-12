@@ -1,15 +1,18 @@
 ## The easy, recommended way
 
 Simply browse to the event on GitHub and click the "edit" button to edit
-the file.
+the file. (For quick reference: This year's events are located in the 
+[2004 directory](https://github.com/OSAS/rh-events/tree/master/2014).)
 
-If there's no file for your conference yet, you can click on the "+"
-page icon to create a new file. Please look at another file for an
-example, or consult the [reference on formatting](Formatting).
+If there's no file for your conference yet, you can 
+[click on the "+" page icon to create a new file](https://github.com/OSAS/rh-events/new/master/2014). 
+Please reference another file, 
+look at [the simple example below](#wiki-quick-copy-and-paste-and-edit-template),
+or consult the [extensive documentation on formatting](Formatting).
 
-If you don't have commit access, it will fork the repo where you can
-edit the file in your own copy. After saving the file, [send a pull
-request](https://help.github.com/articles/creating-a-pull-request) 
+If you don't have commit access, GitHub will fork the repo where you can
+edit the file in your own local copy. After saving the file, 
+[send a pull request](https://help.github.com/articles/creating-a-pull-request) 
 ([detailed info](https://help.github.com/articles/using-pull-requests)). 
 There's a button to do this at the top of the page of your own
 personal "fork".
