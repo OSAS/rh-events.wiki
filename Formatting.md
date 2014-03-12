@@ -312,7 +312,7 @@ talks:
 ### Series
 
 A "series" helps group different talks together, regardless of location
-(virtual or real-world). Please see above for more information.
+(virtual or real-world). Please [see above](#wiki-series) for more information.
 
 
 ```yaml
