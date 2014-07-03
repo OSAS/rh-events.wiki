@@ -77,6 +77,7 @@ series and other information, please
 ## Also acceptable
 
 You may also [file a new issue](https://github.com/OSAS/rh-events/issues/new)
+(also available: [new issue pre-filled with the above template](https://github.com/OSAS/rh-events/issues/new?body=name%3A%20CONFERENCE%20NAME%20HERE%0Alocation%3A%20SOMEPLACE%2C%20COUNTRY%0Astart%3A%202013-01-01%0Aend%3A%202013-01-01%0Adescription%3A%20|%0A%20%20This%20is%20a%20Markdown%20block%20of%20text%20with%20conference%20info.%0A%0A%20%20Additional%20details%20about%20the%20conference%20are%20available%0A%20%20[on%20the%20conference%20website]%28http%3A%2F%2FSOMECONFERENCE.ORG%2F%29.%0A%0Atalks%3A%0A%0A-%20title%3A%20FIRST%20TALK%0A%20%20speaker%3A%20SOME%20NAME%0A%20%20start%3A%202013-01-01%2011%3A00%20PDT%0A%20%20end%3A%202013-01-01%2011%3A30%20PDT%0A%20%20description%3A%20|%0A%20%20%20%20EDIT%20and%20ADD%20your%20own%20description%20here%2C%20using%20Markdown.%0A%20%20%20%20Lists%20are%20supported%2C%20too%3A%0A%0A%20%20%20%20*%20Foo%0A%20%20%20%20*%20Bar%0A%0A-%20title%3A%20SECOND%20TALK%0A%20%20speaker%3A%20SOMEBODY%20ELSE%0A%20%20start%3A%202013-01-01%2012%3A00%20PDT%0A%20%20end%3A%202013-01-01%2012%3A30%20PDT%0A%20%20description%3A%20|%0A%20%20%20%20EDIT%20and%20ADD%20your%20own%20description%20here%2C%20using%20Markdown.))
 in [the issue tracker](https://github.com/OSAS/rh-events/issues).
 
 Please use the [proper formatting](Formatting) still. Thanks!
