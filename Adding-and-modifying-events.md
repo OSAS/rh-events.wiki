@@ -1,8 +1,8 @@
-## The easy, recommended way
+## The easy, recommended way to add events where there is a Red Hat speaker to the [Open Source Community Calendar](http://community.redhat.com/events//) 
 
 Simply browse to the event on GitHub and click the "edit" button to edit
 the file. (For quick reference: This year's events are located in the 
-[2004 directory](https://github.com/OSAS/rh-events/tree/master/2014).)
+[2014 directory](https://github.com/OSAS/rh-events/tree/master/2014).)
 
 If there's no file for your conference yet, you can 
 [click on the "+" page icon to create a new file](https://github.com/OSAS/rh-events/new/master/2014). 
@@ -10,7 +10,7 @@ Please reference another file,
 look at [the simple example below](#wiki-quick-copy-and-paste-and-edit-template),
 or consult the [extensive documentation on formatting](Formatting). 
 
-The filename should be formatted like thus: `FooConference Bar.yml` (spaces and dashes are allowed, StudlyCaps are encouraged, but underscores are slightly frowned upon). The filename is important for everyone editing the repository, but the conference name will be extracted from the data inside the file.
+The filename should be formatted like this: `FooConference Bar.yml` (spaces and dashes are allowed, StudlyCaps are encouraged, but underscores are slightly frowned upon). The filename is important for everyone editing the repository, but the conference name will be extracted from the data inside the file.
 
 If you don't have commit access, GitHub will fork the repo where you can
 edit the file in your own local copy. After saving the file, 
@@ -30,8 +30,8 @@ copy-and-paste-and-edit template, you can start with this:
 ```yaml
 name: CONFERENCE NAME HERE
 location: SOMEPLACE, COUNTRY
-start: 2013-01-01
-end: 2013-01-01
+start: 2013-11-31
+end: 2013-11-31
 description: |
   This is a Markdown block of text with conference info.
 
@@ -42,8 +42,8 @@ talks:
 
 - title: FIRST TALK
   speaker: SOME NAME
-  start: 2013-01-01 11:00 PDT
-  end: 2013-01-01 11:30 PDT
+  start: 2013-11-31 11:00 PDT
+  end: 2013-11-31 11:30 PDT
   description: |
     EDIT and ADD your own description here, using Markdown.
     Lists are supported, too:
@@ -53,8 +53,8 @@ talks:
 
 - title: SECOND TALK
   speaker: SOMEBODY ELSE
-  start: 2013-01-01 12:00 PDT
-  end: 2013-01-01 12:30 PDT
+  start: 2013-11-31 12:00 PDT
+  end: 2013-11-31 12:30 PDT
   description: |
     EDIT and ADD your own description here, using Markdown.
 ```
@@ -83,8 +83,7 @@ in [the issue tracker](https://github.com/OSAS/rh-events/issues).
 Please use the [proper formatting](Formatting) still. Thanks!
 
 
-## Other easy ways
-
-If you're not feeling too confident with YAML, you may also contact
+If this looks intimidating, you may also contact
 anyone with access to the repository directly (via email to the OSAS
 list, for example). We'll be happy to help!
+ 
