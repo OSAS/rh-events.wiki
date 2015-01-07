@@ -2,7 +2,7 @@
 
 Simply browse to the event on GitHub and click the "edit" button to edit
 the file. (For quick reference: This year's events are located in the 
-[2014 directory](https://github.com/OSAS/rh-events/tree/master/2014).)
+[2015 directory](https://github.com/OSAS/rh-events/tree/master/2015).)
 
 If there's no file for your conference yet, you can 
 [click on the "+" page icon to create a new file](https://github.com/OSAS/rh-events/new/master/2014). 
