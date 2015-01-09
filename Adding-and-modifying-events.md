@@ -5,7 +5,7 @@ the file. (For quick reference: This year's events are located in the
 [2015 directory](https://github.com/OSAS/rh-events/tree/master/2015).)
 
 If there's no file for your conference yet, you can 
-[click on the "+" page icon to create a new file](https://github.com/OSAS/rh-events/new/master/2014). 
+[click on the "+" page icon to create a new file](https://github.com/OSAS/rh-events/new/master/2015). 
 Please reference another file, 
 look at [the simple example below](#wiki-quick-copy-and-paste-and-edit-template),
 or consult the [extensive documentation on formatting](Formatting). 
